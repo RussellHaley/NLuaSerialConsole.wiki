@@ -1,3 +1,8 @@
+Bug notes: 
+- The system cannot output numbers, only strings. There doesn't seem to be a way to overload the delegate. use `string.format("%d",num)` or `tostring(num)` to output a number. Working on a fix...
+- Sometimes the system outputs the type of value, not the value. Need to reproduce...
+- wiring event handlers in Lua was broken I think. I seem to remember it was a bug in NLua. Need to Triage.
+ 
 ## Help
 ```
 Commands:
