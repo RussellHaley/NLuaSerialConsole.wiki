@@ -6,7 +6,8 @@ Commands:
 >close - close any open port.
 >run <filename> - execute a lua script.
 >load settings - reload the settings file. Hard coded to ./settings.lua in the executable directory.
->script [close] | <filename> - Opens a file and dumps all stdin and stdout to that file. >script close will close the file. Only one file is allowed at a time.
+>script [close] | <filename> - Opens a file and dumps all stdin and stdout to that file. 
+   script close will close the file. Only one file is allowed at a time.
 >show [version|ports] - 'version' displays the current version. 'ports' lists all the ports on the computer.
 >clear - clears the screen.
 
